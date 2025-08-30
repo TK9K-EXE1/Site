@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Site Incrível</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚀 Meu Site Incrível</h1>
+            <p>Feito com HTML, CSS, JS e PHP</p>
+        </header>
+
+        <main>
+            <section class="sobre">
+                <h2>Sobre Mim</h2>
+                <p>Sou um desenvolvedor apaixonado por tecnologia, design e inovação.</p>
+                <button onclick="mostrarMensagem()">Clique para Surpresa</button>
+                <p id="mensagem"></p>
+            </section>
+
+            <section class="contato">
+                <h2>Contato</h2>
+                <form action="processa.php" method="POST">
+                    <input type="text" name="nome" placeholder="Seu nome" required>
+                    <input type="email" name="email" placeholder="Seu e-mail" required>
+                    <textarea name="mensagem" placeholder="Sua mensagem..." required></textarea>
+                    <button type="submit">Enviar</button>
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <p>© 2025 - Feito com 💙 por Você</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
